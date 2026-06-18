@@ -1,0 +1,22 @@
+{"_e":"root:init","_t":1781807805345,"format":"v0-jsonl","version":"56.1.16"}
+{"_e":"env:mode","_t":1781807805347,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1781807805352,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1781807805934,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1781807806808,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1781807816718,"atlas":false,"workers":8,"host":"::1","port":8081}
+{"_e":"root:init","_t":1781808000817,"format":"v0-jsonl","version":"56.1.16"}
+{"_e":"env:mode","_t":1781808000819,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1781808000826,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1781808001341,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1781808001925,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1781808019771,"atlas":false,"workers":8,"host":"::1","port":8082}
+{"_e":"root:init","_t":1781808475005,"format":"v0-jsonl","version":"56.1.16"}
+{"_e":"env:mode","_t":1781808475007,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1781808475014,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1781808475555,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1781808476307,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1781808485475,"atlas":false,"workers":8,"host":"::1","port":8082}
+{"_e":"metro:bundling:started","_t":1781808507042,"id":"1","platform":"web","environment":null,"entry":"node_modules\\expo\\AppEntry.js"}
+{"_e":"metro:bundling:done","_t":1781808520248,"id":"1","total":192,"ms":13202.5181}
+{"_e":"metro:client_log","_t":1781808520715,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1781808520719,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}

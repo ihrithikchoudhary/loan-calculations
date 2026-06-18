@@ -1,0 +1,15 @@
+
+> loan-calculator-rn@1.0.0 web
+> expo start --web --localhost --port 8082
+
+Starting project at C:\Users\hrith\Desktop\Loan app
+Starting Metro Bundler
+
+Waiting on http://localhost:8082
+Logs for your project will appear below.
+Web Bundled 13203ms node_modules\expo\AppEntry.js (192 modules)
+Web  WARN  "shadow*" style props are deprecated. Use "boxShadow".
+Web  LOG  Running application "main" with appParams:
+ {"hydrate": undefined, "rootTag": "#root"} 
+Development-level warnings: ON.
+Performance optimizations: OFF.
